@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-navy text-white antialiased;
+  background-image: radial-gradient(circle at 20% 10%, rgba(212, 175, 55, 0.12), transparent 38%),
+    radial-gradient(circle at 80% 70%, rgba(88, 105, 130, 0.18), transparent 42%);
+}
+
+.section-shell {
+  @apply mx-auto w-full max-w-7xl px-6 md:px-8;
+}
+
+.glass {
+  @apply border border-white/10 bg-white/5 backdrop-blur-md;
+}
+
+.gold-gradient {
+  @apply bg-gradient-to-r from-yellow-200 via-accent to-yellow-300 bg-clip-text text-transparent;
+}
